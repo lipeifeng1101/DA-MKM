@@ -5,7 +5,7 @@
 
 Official Implementation of
 "Enhanced Finger Vein Recognition via Deformation-Aware Multi-Keypoint Matching"
-(The Visual Computer 2026)
+(Pattern Analysis and Applications 2026)
 
 This repository provides the complete implementation of our novel DA-MKM framework, which achieves state-of-the-art performance on multiple finger vein recognition benchmarks through three key innovations:
 
